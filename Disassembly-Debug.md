@@ -21,7 +21,7 @@ w16=0，w17=1所以触发了bugon，目前比较倾向是w17寄存器偶现发�
 # 三、分析记录
 - **cat sysdump.core* > vmcore** 将所有dump合成一个
 - **找到对应版本的vmlinux**
-- 将vmcore和vmlinux文件放到项目代码的tools/crash/pycrash/bin目录，使用crash工具去解析，crash工具可以从S项目代码的tools/crash/pycrash/bin目录找到，使用其中的crash工具，解析vmcore  
+- 将vmcore和vmlinux文件放到项目代码的tools/crash/pycrash/bin目录，使用crash工具去解析，crash工具可以从tools/crash/pycrash/bin目录找到，使用其中的crash工具，解析vmcore  
 
 **./crash_arm64 -m vabits_actual=39 -m phys_offset=0x80000000 -m kimage_voffset=0xffffffbf90000000 vmlinux vmcore@0x80000000 --cpus 8**   
 
