@@ -23,9 +23,9 @@ cat /dev/ser2 &
 echo sdf > /dev/ser2
 
 ### test locally
-# cat /dev/ser1 &                                           
+#cat /dev/ser1 &                                           
 [2] 1282119
-# echo sd > /dev/ser1
+#echo sd > /dev/ser1
 sd
 [2] + Stopped (tty input)  cat /dev/ser1
 
@@ -43,6 +43,6 @@ fi
 +on -ae devc-quipv3 -e -b115200 -lt 10 &
 +
 USB2_ENABLE=1
-# Not assign ip address to ax0
+#Not assign ip address to ax0
 export ASIX_IPADDR=
 ===========================
