@@ -1,4 +1,4 @@
-# method
+# Method
 1. SSC_QUP_SE_1 can be used as uart 2 lines.
 
 2. how to use uart driver, pls refer to the document: 80-PG469-39
@@ -22,14 +22,14 @@ in32 0x268422C
 cat /dev/ser2 &
 echo sdf > /dev/ser2
 
-# test locally
+# Test 
 cat /dev/ser1 &                                           
 [2] 1282119
 echo sd > /dev/ser1
 sd
 [2] + Stopped (tty input)  cat /dev/ser1
 
-# how to add in code
+# How to add in code
 target/hypervisor/host/startup.qvmhost.tmpl
 ===========================
 diff --git a/target/hypervisor/host/startup.qvmhost.tmpl b/target/hypervisor/host/startup.qvmhost.tmpl
@@ -44,5 +44,3 @@ fi
 +
 USB2_ENABLE=1
 # Not assign ip address to ax0
-export ASIX_IPADDR=
-===========================
