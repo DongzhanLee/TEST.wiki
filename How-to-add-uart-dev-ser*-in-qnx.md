@@ -30,17 +30,20 @@ sd
 [2] + Stopped (tty input)  cat /dev/ser1
 
 # How to add in code
-target/hypervisor/host/startup.qvmhost.tmpl
-===========================
-diff --git a/target/hypervisor/host/startup.qvmhost.tmpl b/target/hypervisor/host/startup.qvmhost.tmpl
-index 7f53a64b..ac7755da 100755
---- a/target/hypervisor/host/startup.qvmhost.tmpl
-+++ b/target/hypervisor/host/startup.qvmhost.tmpl
-@@ -25,6 +25,8 @@ then
-fi
-# endif
 
-+on -ae devc-quipv3 -e -b115200 -lt 10 &
-+
-USB2_ENABLE=1
-# Not assign ip address to ax0
+`target/hypervisor/host/startup.qvmhost.tmpl`
+`===========================`
+`diff --git a/target/hypervisor/host/startup.qvmhost.tmpl b/target/hypervisor/host/startup.qvmhost.tmpl`
+`index 7f53a64b..ac7755da 100755`
+`--- a/target/hypervisor/host/startup.qvmhost.tmpl`
+`+++ b/target/hypervisor/host/startup.qvmhost.tmpl`
+`@@ -25,6 +25,8 @@ then`
+`fi`
+`#endif`
+
+`+on -ae devc-quipv3 -e -b115200 -lt 10 &`
+`+`
+`USB2_ENABLE=1`
+`# Not assign ip address to ax0`
+`export ASIX_IPADDR=`
+`===========================`
